@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Halaman Kontak - SIG Pedurungan">
+    <meta name="author" content="Agustiningtyas Dyahretno Supriyani">
+
+    <title>SIGeografis "Kontak"</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="icon" href="images/favicon.png">
+
+    <style>
+        :root { 
+            --purple-main: #512da8; 
+            --purple-hover: #311b92; 
+            --purple-light-bg: #f3e5f5; 
+        }
+
+        body { font-family: 'Open Sans', sans-serif; background-color: #fff; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; font-weight: 700; }
+
+        /* === Navbar === */
+        nav.navbar { 
+            background-color: var(--purple-main) !important; 
+            padding: 10px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Styling Logo di Navbar (PENTING) */
+        .navbar-brand img {
+            max-height: 40px; 
+            width: auto;      
+        }
+
+        .nav-link { font-weight: 600; margin-left: 15px; color: rgba(255,255,255,0.8) !important; }
+        .nav-link:hover { color: #fff !important; }
+        .active .nav-link { color: #fff !important; text-decoration: underline; }
+
+        /* === Layout Halaman === */
+        .page-header {
+            padding-top: 120px;
+            padding-bottom: 30px;
+            background-color: var(--purple-light-bg);
+            text-align: center;
+        }
+
+        .content-section {
+            padding: 50px 0;
+            min-height: 60vh;
+        }
+        
+        /* === Card Kontak === */
+        .contact-card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            border-left: 5px solid var(--purple-main);
+            height: 100%;
+        }
+
+        .contact-icon-box {
+            display: flex;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            background-color: var(--purple-light-bg);
+            color: var(--purple-main);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 1.2rem;
+            margin-right: 15px;
+        }
+
+        /* === Form === */
+        .form-control-input { 
+            width: 100%; 
+            padding: 12px 20px; 
+            margin-bottom: 20px; 
+            border: 1px solid #ddd; 
+            border-radius: 30px; 
+            background-color: #f9f9f9;
+            transition: all 0.3s;
+        }
+        
+        .form-control-input:focus {
+            border-color: var(--purple-main);
+            background-color: #fff;
+            outline: none;
+            box-shadow: 0 0 8px rgba(81, 45, 168, 0.2);
+        }
+        
+        textarea.form-control-input {
+            border-radius: 20px; /* Radius lebih kecil untuk textarea */
+        }
+
+        /* === Tombol === */
+        .btn-solid-lg { 
+            background: var(--purple-main); 
+            color: #fff !important; 
+            border-radius: 30px; 
+            width: 100%; 
+            padding: 12px; 
+            border: 2px solid var(--purple-main);
+            font-weight: 700;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+        .btn-solid-lg:hover { 
+            background: transparent; 
+            color: var(--purple-main) !important;
+            transform: translateY(-2px);
+        }
+        
+        footer { background-color: #333; color: #fff; padding: 20px 0; margin-top: 50px; }
+    </style>
+</head>
+<body data-spy="scroll" data-target=".fixed-top">
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/sig.png" alt="SI Geografi">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarsMain">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="latar-belakang.html">Latar Belakang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="peta.html">Peta</a></li>
+                    <li class="nav-item"><a class="nav-link" href="data.html">Data Statistik</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header">
+        <div class="container" data-aos="fade-down">
+            <h2 style="color: var(--purple-main);">Hubungi Peneliti</h2>
+            <p class="lead">Punya pertanyaan tentang analisis data ini? Silakan kirim pesan.</p>
+        </div>
+    </div>
+
+    <div class="content-section">
+        <div class="container">
+            <div class="row">
+                
+                <div class="col-lg-5 mb-4" data-aos="fade-right">
+                    <div class="contact-card">
+                        <h4 class="mb-4" style="color: #333;">Informasi Kontak</h4>
+                        
+                        <div class="contact-icon-box">
+                            <div class="icon-circle"><i class="fas fa-user"></i></div>
+                            <div>
+                                <strong class="d-block">Peneliti</strong>
+                                <span>Agustiningtyas Dyahretno Supriyani</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-icon-box">
+                            <div class="icon-circle"><i class="fas fa-id-card"></i></div>
+                            <div>
+                                <strong class="d-block">NPM</strong>
+                                <span>23670022</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-icon-box">
+                            <div class="icon-circle"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <strong class="d-block">Email</strong>
+                                <a href="mailto:23670022@upgris.ac.id" style="color: var(--purple-main);">23670022@upgris.ac.id</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-icon-box">
+                            <div class="icon-circle"><i class="fas fa-university"></i></div>
+                            <div>
+                                <strong class="d-block">Instansi</strong>
+                                <span>Fakultas Teknik dan Informatika<br>Universitas PGRI Semarang</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7" data-aos="fade-left">
+                    <div class="contact-card" style="border-left: none; border-top: 5px solid var(--purple-main);">
+                        <h4 class="mb-4" style="color: #333;">Kirim Pesan</h4>
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" class="form-control-input" placeholder="Nama Lengkap Anda" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-control-input" placeholder="Alamat Email" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-control-input" placeholder="Tulis pesan atau pertanyaan Anda di sini..." rows="5" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <button type="submit" class="btn-solid-lg">KIRIM PESAN <i class="fas fa-paper-plane ml-2"></i></button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <p class="small mb-0">Copyright © Agustiningtyas Dyahretno Supriyani</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script> 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <script> 
+        AOS.init(); 
+
+        // Simulasi Kirim Pesan (Agar terlihat interaktif saat demo)
+        $('#contactForm').on('submit', function(e) {
+            e.preventDefault(); // Mencegah refresh halaman
+            
+            // Tampilkan Alert
+            alert("Terima kasih! Pesan Anda telah berhasil terkirim ke peneliti.");
+            
+            // Reset Form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

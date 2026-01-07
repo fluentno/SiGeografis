@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="Peta Interaktif Persebaran Disabilitas Pedurungan">
+    <meta name="author" content="Agustiningtyas Dyahretno Supriyani">
+
+    <title>SIGeografis "Peta"</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <link rel="icon" href="images/favicon.png">
+
+    <style>
+        :root { 
+            --purple-main: #512da8; 
+            --purple-hover: #311b92; 
+            --purple-light-bg: #f3e5f5; 
+        }
+        
+        body { font-family: 'Open Sans', sans-serif; background-color: #fff; }
+        h1, h2, h3, h4, h5, h6 { font-family: 'Poppins', sans-serif; font-weight: 700; color: #333; }
+
+        /* === Navbar === */
+        nav.navbar { 
+            background-color: var(--purple-main) !important; 
+            padding: 10px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Styling Logo di Navbar (PENTING) */
+        .navbar-brand img {
+            max-height: 40px; 
+            width: auto;      
+        }
+
+        .nav-link { font-weight: 600; margin-left: 15px; color: rgba(255,255,255,0.8) !important; }
+        .nav-link:hover { color: #fff !important; }
+        .active .nav-link { color: #fff !important; text-decoration: underline; }
+        
+        /* === Page Content === */
+        .page-header {
+            padding-top: 120px;
+            padding-bottom: 20px;
+            background-color: var(--purple-light-bg);
+        }
+        
+        /* Frame Peta agar Responsif */
+        .map-container {
+            position: relative;
+            width: 100%;
+            padding-bottom: 75%; /* Rasio Aspek 4:3 */
+            height: 0;
+            border: 4px solid #fff;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: #eee; /* Loading color */
+        }
+        
+        .map-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* === Legenda / Keterangan === */
+        .legend-item {
+            margin-bottom: 10px;
+            font-size: 1rem;
+            display: flex;
+            align-items: center;
+        }
+        .legend-box {
+            width: 25px;
+            height: 25px;
+            margin-right: 15px;
+            border: 1px solid #999;
+            display: inline-block;
+            border-radius: 3px;
+        }
+
+        /* === Tombol === */
+        .btn-solid-lg { 
+            background: var(--purple-main); 
+            color: #fff !important; 
+            border-radius: 50px; 
+            padding: 12px 35px; 
+            font-weight: 600;
+            border: 2px solid var(--purple-main);
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-solid-lg:hover { 
+            background: transparent; 
+            color: var(--purple-main) !important; 
+        }
+
+        /* Footer */
+        footer { background-color: #333; color: #fff; padding: 20px 0; margin-top: 50px; }
+    </style>
+</head>
+<body data-spy="scroll" data-target=".fixed-top">
+
+    <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="images/sig.png" alt="SI Geografi">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsMain">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarsMain">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="latar-belakang.html">Latar Belakang</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="peta.html">Peta</a></li>
+                    <li class="nav-item"><a class="nav-link" href="data.html">Data Statistik</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header text-center">
+        <div class="container">
+            <div data-aos="fade-down">
+                <h2 style="color: var(--purple-main);">Peta Persebaran & Lokasi SLB</h2>
+                <p class="lead">Visualisasi data penyandang disabilitas Kecamatan Pedurungan Tahun 2023.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4 mb-5">
+        <div class="row">
+            <div class="col-lg-8" data-aos="zoom-in">
+                <div class="map-container">
+                    <iframe src="slb.html" title="Peta SLB"></iframe>
+                </div>
+                <p class="text-center text-muted mt-2 small"><em>Gunakan mouse untuk zoom dan geser peta. Klik wilayah untuk info detail.</em></p>
+            </div>
+
+            <div class="col-lg-4" data-aos="fade-left">
+                <div class="card shadow-sm border-0">
+                    <div class="card-body">
+                        <h4 class="card-title" style="color: var(--purple-main);">Legenda Peta</h4>
+                        <hr>
+                        
+                        <div class="legend-item">
+                            <i class="fas fa-star text-danger" style="font-size: 1.5rem; width: 25px; margin-right: 15px; text-align: center;"></i>
+                            <span><strong>Lokasi SLB</strong> (Sekolah Luar Biasa)</span>
+                        </div>
+
+                        <div class="legend-item">
+                            <span class="legend-box" style="background-color: #482878;"></span> <span><strong>39 - 55 Jiwa</strong><br><small class="text-muted">Kategori Tinggi</small></span>
+                        </div>
+
+                        <div class="legend-item">
+                            <span class="legend-box" style="background-color: #ffffff;"></span> <span><strong>22 - 39 Jiwa</strong><br><small class="text-muted">Kategori Sedang</small></span>
+                        </div>
+
+                        <div class="legend-item">
+                            <span class="legend-box" style="background-color: #e67e22;"></span> <span><strong>6 - 22 Jiwa</strong><br><small class="text-muted">Kategori Rendah</small></span>
+                        </div>
+
+                        <hr>
+                        <h5 style="color: var(--purple-main);">Temuan Singkat:</h5>
+                        <p class="small text-justify">
+                            Peta menunjukkan adanya <strong>ketidakmerataan</strong>. Wilayah berwarna ungu tua (Tlogomulyo & Muktiharjo Kidul) memiliki jumlah penyandang disabilitas tertinggi, namun <strong>tidak memiliki simbol Bintang Merah (SLB)</strong> di dalamnya.
+                        </p>
+                        
+                        <div class="text-center mt-4">
+                            <a class="btn-solid-lg btn-block" href="data.html">Lihat Tabel Data &raquo;</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <p class="small mb-0">Copyright © Agustiningtyas Dyahretno Supriyani</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script> 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script> AOS.init(); </script>
+</body>
+</html>
